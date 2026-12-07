@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* **MSc Computational Science and Engineering**, ETH Zürich, 2023–2026 (degree conferred February 2027)
+* **MSc Computational Science and Engineering**, ETH Zürich, 2023–2026 (all requirements completed September 2026, formal conferral by February 2027)
   * Track: Artificial Intelligence, Robotics and Computational Biology
   * Thesis: *Neural Discrete Equilibria for Shallow Water and Magnetohydrodynamic Flows*
 * **Visiting Student Researcher**, UC Berkeley / ICSI, Mahoney Group, March–December 2026
@@ -28,7 +28,9 @@ Experience
   * Taught an AI, ML and cybersecurity course at Oxford Royale Academy (summer 2025)
   * Briefed 20+ journalists on AI and cyber threats at an event hosted by Google Switzerland (2025)
 * **Technical Lead**, TIE International, New York, October–November 2024
+  * Mentored Swiss apprentices through a month-long professional exchange and matched them with technical projects at NYC startups and NYU
 * **Corporate Development Working Student**, Exeon Analytics, Zürich, February 2022–August 2023
+  * IT onboarding and support for new employees, application screening, and relationship management with ETH and EPFL student organizations
 * **First Lieutenant**, Swiss Armed Forces, 2016–2018 (led up to 60 people)
 
 Publications
@@ -42,7 +44,7 @@ Skills
 * Python, C++, CUDA, MPI, OpenMP, SQL, Docker, Git
 * Deep learning, reinforcement learning, NLP, adversarial and robust ML
 * Numerical methods for PDEs, computational fluid dynamics, HPC clusters
-* Languages: English, German, Italian (native), French (working)
+* Languages: English (professional), German and Italian (native), French (limited)
 
 Leadership
 ======

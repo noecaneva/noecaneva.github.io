@@ -8,8 +8,8 @@ redirect_from:
 ---
 
 I work at the intersection of scientific machine learning, AI safety and security. I hold an MSc in
-Computational Science and Engineering from ETH Zürich (coursework and thesis complete, degree
-conferred February 2027), and I did my master's thesis as a Visiting Student Researcher at UC Berkeley
+Computational Science and Engineering from ETH Zürich (coursework and thesis completed in
+September 2026, formal conferral by February 2027), and I did my master's thesis as a Visiting Student Researcher at UC Berkeley
 and ICSI in the Mahoney Group.
 
 My thesis, *Neural Discrete Equilibria for Shallow Water and Magnetohydrodynamic Flows*, extends the

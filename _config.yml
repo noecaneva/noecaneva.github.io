@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Noè Canevascini"
   pronouns         : "he/him"  
-  bio              : "Scientific ML, AI safety and security. MSc CSE, ETH Zürich; visiting researcher at UC Berkeley."
+  bio              : "Scientific ML, AI safety and security. MSc Computational Science and Engineering, ETH Zürich; visiting researcher at UC Berkeley."
   location         : "San Francisco, CA"
   employer         : 
   uri              : # URL
@@ -143,7 +143,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png   # Social media default site image (lives in /images/)
+og_image                 : profile.png   # Social media default site image (lives in /images/)
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -151,6 +151,8 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://github.com/noecaneva"
+    - "https://www.linkedin.com/in/noe-canevascini/"
 
 
 # Analytics

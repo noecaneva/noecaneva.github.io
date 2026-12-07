@@ -10,8 +10,12 @@ the same results table.
 
 In the first experiment, GRPO on Qwen2.5-1.5B-Instruct (LoRA) learned to split multi-hop HotpotQA
 questions into one short query per hop, reaching recall@9 of 0.915 against 0.853 for a dense
-single-shot baseline. It did not learn when to stop searching, which is the next experiment.
-Single run, one seed; the limitations are stated in the repository.
+single-shot baseline. It did not learn when to stop searching. That first result is a
+single run with one seed; the limitations are stated in the repository.
+
+Later experiments cover reward hacking, transfer to an unseen harness and seed variance. In one, a
+lazy string-check grader was gamed: the grader score rose from 0.20 to 0.85 while real recall stayed
+near 0.65.
 
 I designed the experiments and checked the analyses; the code and runs were produced with Claude Code
 under that direction.
